@@ -4,7 +4,7 @@ const scenes =
 {
   startMenu: lazy(() => import("./components/StartMenu"))
 };
-
+//shit shit
 function App() 
 {
   const [currentScene, setCurrentScene] = useState("startMenu");
