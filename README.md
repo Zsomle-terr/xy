@@ -20,4 +20,3 @@ If you are developing a production application, we recommend using TypeScript wi
 <<<<<<< HEAD
 >>>>>>> 2db2c19 (Initial commit)
 =======
->>>>>>> 33e2f38211a4837e8581477af40a4bcce1560a97
