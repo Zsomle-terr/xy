@@ -1,4 +1,4 @@
-import rotScreneImg from "../assets/rotatescreen.png"
+import rotScreneImg from "../assets/phoney.png"
 import credits from "../assets/credits.png"
 
 function goFull()
@@ -21,7 +21,7 @@ export default function StartMenu({setCurrentScene})
     return(
         <div className="background-cont">
             <img
-                className={ isMobileDevice ? "fullScrene" : "hidden"}
+                className={ isMobileDevice ? "phone" : "hidden"}
                 src={rotScreneImg}
                 alt="kys"
                 onAnimationEnd={(event) => 
@@ -34,7 +34,7 @@ export default function StartMenu({setCurrentScene})
             <img
                 id="credits"
                 className="hidden"
-                src={credits}
+                src={credits }
                 alt="kys2"
                 onAnimationEnd={(event) => 
                     {
