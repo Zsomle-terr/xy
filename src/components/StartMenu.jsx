@@ -18,6 +18,8 @@ export default function StartMenu({setCurrentScene})
     let regexp = /android|iphone|kindle|ipad/i;
     let isMobileDevice = regexp.test(details);
 
+    document.addEventListener("pointerdown", goFull);
+
     return(
         <div className="background-cont">
             <img
@@ -53,7 +55,7 @@ export default function StartMenu({setCurrentScene})
                     className="menuButton"
                     onClick={() => 
                         {
-                            goFull();
+                            
                         }}
                 >
                     <h1>
@@ -64,8 +66,6 @@ export default function StartMenu({setCurrentScene})
                     className="menuButton"
                     onClick={() => 
                         {
-                            goFull();
-                            
                             document.getElementById("credits").classList.remove("hidden");
                             document.getElementById("credits").classList.add("fullScrene");
                             document.getElementById("menu").classList.remove("menu")
