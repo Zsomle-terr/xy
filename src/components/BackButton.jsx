@@ -1,4 +1,4 @@
-export default function BackButton({back}, {setCurrentScene})
+export default function BackButton({back, setCurrentScene})
 {
     return(
         <div className="back_button-cont">
