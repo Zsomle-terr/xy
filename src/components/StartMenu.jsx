@@ -55,7 +55,7 @@ export default function StartMenu({setCurrentScene})
                     className="menuButton"
                     onClick={() => 
                         {
-                            
+                            setCurrentScene("p01")
                         }}
                 >
                     <h1>

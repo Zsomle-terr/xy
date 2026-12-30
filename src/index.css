@@ -27,9 +27,17 @@ h1
   align-content: center;
   position: relative;
 }
-
-.hidden{
-  display: none;
+.back_button-cont
+{
+  display: table-cell;
+  position: absolute;
+  align-items: center;
+  left: 50%;
+  top: 92%;
+  height: 10vh;
+  width: 80vh;
+  transform: translate(-50%,-50%);
+  -ms-transform: translate(-50%,-50%);
 }
 .menu
 {
@@ -39,6 +47,11 @@ h1
   align-self: center;
   animation: fade_in 1s linear forwards;
 }
+
+.hidden{
+  display: none;
+}
+
 .menuButton
 {
   height: 18%;
@@ -51,6 +64,59 @@ h1
   display: block;
   transition-duration: 0.4;
 }
+.back_button-button
+{
+  border-radius: 1vh;
+  border: 1vh solid white;
+  background-color: rgb(0 0 0 / 0%);
+  opacity: 1;
+  height: 100%;
+  width: 100%;
+  vertical-align: center;
+}
+.path-button01, .path-button02, .path-button03A, .path-button03B
+{
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(0,0,0/50%);
+  opacity: 0.3;
+  min-height: none;
+  min-width: none;
+  border: none;
+  cursor: pointer;
+}
+.path-button01
+{
+  top: 25%;
+  left: 52.5%;
+  height: 50dvh;
+  width: 55vh;
+}
+.path-button02
+{
+  left: 52%;
+  top: 40%;
+  height: 60vh;
+  width: 50vh;
+}
+.path-button03A
+{
+  left: 40%;
+  top: 45%;
+  height: 90vh;
+  width: 40vh;
+}
+.path-button03B
+{
+  left: 60%;
+  top: 70%;
+  height: 40vh;
+  width: 60vh;
+}
+
 .fullScrene
 {
   opacity: 0;
@@ -74,6 +140,16 @@ h1
   transform: translate(-50%);
   -ms-transform: translate(-50%);
   animation: turn90 4s linear forwards;
+}
+.fullScrene_no_anim
+{
+  opacity: 1;
+  height: 100vh;
+  align-self: center;
+  vertical-align: center;
+  position: absolute;
+  transform: translate(-50%);
+  -ms-transform: translate(-50%);
 }
 @keyframes turn90
 {
