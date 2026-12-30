@@ -47,6 +47,19 @@ h1
   align-self: center;
   animation: fade_in 1s linear forwards;
 }
+.grimm
+{ 
+  position: absolute;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(0,0,0/50%);
+  opacity: 1;
+  min-height: none;
+  min-width: none;
+  height: 80vh;
+  top: 50%;
+  left: 60%;
+}
 
 .hidden{
   display: none;
@@ -74,7 +87,18 @@ h1
   width: 100%;
   vertical-align: center;
 }
-.path-button01, .path-button02, .path-button03A, .path-button03B
+.path-button01, 
+.path-button02, 
+.path-button03A, 
+.path-button03B, 
+.path-button04A, 
+.path-button05A,
+.path-button06A,
+.path-button07A,
+.path-button08A,
+.path-button09A,
+.path-button10A,
+.path-button11A
 {
   margin: 0;
   padding: 0;
@@ -115,6 +139,65 @@ h1
   top: 70%;
   height: 40vh;
   width: 60vh;
+}
+.path-button04A
+{
+  left: 45%;
+  top: 40%;
+  height: 60vh;
+  width: 40vh;
+}
+.path-button05A
+{
+  top: 40%;
+  left: 55%;
+  height: 60vh;
+  width: 45vh;
+}
+.path-button06A
+{
+  top: 40%;
+  left: 55%;
+  height: 50vh;
+  width: 40vh;
+}
+.path-button07A
+{
+  top: 35%;
+  left: 50%;
+  height: 40vh;
+  width: 30vh;
+}
+.path-button08A
+{
+  top: 45%;
+  left: 50%;
+  height: 40vh;
+  width: 30vh;
+}
+.path-button09A
+{
+  top: 40%;
+  left: 52%;
+  height: 40vh;
+  width: 30vh;
+}
+.path-button10A
+{
+  top: 40%;
+  left: 50%;
+  height: 30vh;
+  width: 40vh;
+}
+.path-button11A
+{
+  top: 35%;
+  left: 50%;
+  height: 40vh;
+  width: 30vh;
+}
+.path-button12A
+{
 }
 
 .fullScrene
